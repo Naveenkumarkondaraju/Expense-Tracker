@@ -1,0 +1,77 @@
+body{
+    background-color: #f2f2f2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.container{
+    background-color: white;
+    padding: 20px ;
+    border-radius: 20px;
+    width: 620px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+h1{
+    text-align: center;
+    margin-bottom: 10px;
+}
+.balance{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.income-expense{
+    /* display: flex; */
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, button{
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+button{
+    /* background-color: #4CAF50; */
+    color: orange;
+    cursor: pointer;
+}
+
+button:hover{
+    /* background-color: #4CAF50; */
+    background-color: black;
+}
+
+#list{
+    list-style: none;
+    padding: 0;
+}
+
+#list li{
+    background-color: #f9f9f9;
+    padding: 10px;
+    margin: 5px 0;
+    border-right: 5px solid;
+    display: flex;
+    justify-content: space-between;
+}
+
+li.income{border-color: green; }
+li.expense{border-color: red;}
+
+#clearBtn {
+  background-color: skyblue;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+#clearBtn:hover {
+  background-color: darkred;
+}
+
